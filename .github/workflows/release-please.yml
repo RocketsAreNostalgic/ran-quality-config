@@ -1,0 +1,21 @@
+name: Release Please
+
+on:
+  workflow_run:
+    workflows: [Quality]
+    types: [completed]
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  release:
+    permissions:
+      actions: write
+      contents: write
+      issues: write
+      pull-requests: write
+    uses: RocketsAreNostalgic/.github/.github/workflows/release-profile-a.yml@678172c25ac4e5ab54ce824018cae55c489b506e
+    with:
+      expected-workflow-path: .github/workflows/quality.yml
+      release-pr-head: release-please--branches--main--components--quality-config

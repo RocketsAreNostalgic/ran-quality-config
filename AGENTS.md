@@ -50,6 +50,10 @@ Consumer migrations should show that shared config adoption preserves or strengt
 
 GitHub Actions is the workflow control plane; jobs run on standard GitHub-hosted Ubuntu 24.04 runners (`ubuntu-24.04`). Keep third-party actions pinned to immutable commit SHAs and checkout credentials disabled before project-controlled commands run.
 
+## Releases
+
+Read [RELEASING.md](RELEASING.md) before you title a PR that changes shipped files, or touch release automation. Use the shared [Release Please skill](https://github.com/RocketsAreNostalgic/.github/blob/main/.agents/skills/release-please/SKILL.md). Only the owner approves merging a release PR.
+
 ## Blacksmith AI prohibition
 
 Blacksmith is approved only as GitHub Actions runner infrastructure where a

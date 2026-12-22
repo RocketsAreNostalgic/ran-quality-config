@@ -11,6 +11,22 @@ The package centralises the organisation-level ancestry for ESLint, Prettier and
 - `@rocketsarenostalgic/quality-config/stylelint/wordpress`
 - `@rocketsarenostalgic/quality-config/stylelint/wordpress-scss`
 
+## Pin a release
+
+Consumers pin the commit of a tagged release on `main`, not a branch or pull request commit. The package isn't on npm, so install it from GitHub. Find the commit for a [release](https://github.com/RocketsAreNostalgic/ran-quality-config/releases):
+
+```sh
+git ls-remote https://github.com/RocketsAreNostalgic/ran-quality-config.git refs/tags/v0.1.0
+```
+
+Then put the full commit in the consumer's `package.json`:
+
+```json
+"@rocketsarenostalgic/quality-config": "github:RocketsAreNostalgic/ran-quality-config#<tag-commit>"
+```
+
+In the install commands below, use that `github:` address in place of the package name. [Releases](RELEASING.md) explains how a version is published.
+
 ## Tool-family peers
 
 The public entry points are independently consumable by tool family. The shared package declares its upstream WordPress configs and host-tool requirements as optional peers so installing one family does not force unrelated quality tools into the consumer.
