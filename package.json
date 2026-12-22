@@ -40,17 +40,39 @@
     "typescript": ">=5 <7"
   },
   "peerDependenciesMeta": {
-    "@babel/core": { "optional": true },
-    "@wordpress/eslint-plugin": { "optional": true },
-    "@wordpress/prettier-config": { "optional": true },
-    "@wordpress/stylelint-config": { "optional": true },
-    "eslint": { "optional": true },
-    "prettier": { "optional": true },
-    "react": { "optional": true },
-    "react-dom": { "optional": true },
-    "stylelint": { "optional": true },
-    "stylelint-scss": { "optional": true },
-    "typescript": { "optional": true }
+    "@babel/core": {
+      "optional": true
+    },
+    "@wordpress/eslint-plugin": {
+      "optional": true
+    },
+    "@wordpress/prettier-config": {
+      "optional": true
+    },
+    "@wordpress/stylelint-config": {
+      "optional": true
+    },
+    "eslint": {
+      "optional": true
+    },
+    "prettier": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    },
+    "stylelint": {
+      "optional": true
+    },
+    "stylelint-scss": {
+      "optional": true
+    },
+    "typescript": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@babel/core": "7.29.7",
